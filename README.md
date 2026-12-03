@@ -12,6 +12,10 @@
 ![](https://streak-stats.demolab.com/?user=dilippatel0225&theme=aura&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=dilippatel0225&theme=aura&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
+## 🦊 GitLab Stats
+![](https://gitlab-readme-stats.vercel.app/api?username=YOUR_GITLAB_USERNAME&theme=dark&hide_border=false)
+![](https://gitlab-readme-stats.vercel.app/api/top-langs?username=YOUR_GITLAB_USERNAME&theme=dark&hide_border=false&layout=compact)
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=dilippatel0225&theme=aura&no-frame=false&no-bg=true&margin-w=4)
 
