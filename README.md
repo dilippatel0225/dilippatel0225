@@ -126,8 +126,13 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
     <td><b>🤖 AI-Assisted Engineering</b></td>
     <td>
       <img src="https://img.shields.io/badge/Claude-D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+      <img src="https://img.shields.io/badge/Antigravity-4285F4.svg?style=for-the-badge&logoColor=white" alt="Antigravity" />
       <img src="https://img.shields.io/badge/GitHub%20Copilot-181717.svg?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Codex-10A37F.svg?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
+      <img src="https://img.shields.io/badge/ChatGPT-74AA9C.svg?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2.svg?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/Perplexity-1FB8CD.svg?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity" />
+      <img src="https://img.shields.io/badge/Grok-000000.svg?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
     </td>
   </tr>
   <tr>
@@ -159,23 +164,22 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
   <tr>
     <td><b>🧰 Collaboration &amp; Ops</b></td>
     <td>
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
       <img src="https://img.shields.io/badge/Jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
       <img src="https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
       <img src="https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
     </td>
   </tr>
+  <tr>
+    <td><b>🏠 Homelab, Media &amp; Hardware</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Home%20Assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white" alt="Home Assistant" />
+      <img src="https://img.shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c" alt="FFmpeg" />
+      <img src="https://img.shields.io/badge/NVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white" alt="NVIDIA" />
+      <img src="https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white" alt="AMD" />
+    </td>
+  </tr>
 </table>
-
-<details>
-  <summary><b>🏠 Homelab, Media &amp; Hardware Interests</b></summary>
-  <br/>
-  <p align="left">
-    <img src="https://img.shields.io/badge/Home%20Assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white" alt="Home Assistant" />
-    <img src="https://img.shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c" alt="FFmpeg" />
-    <img src="https://img.shields.io/badge/NVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white" alt="NVIDIA" />
-    <img src="https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white" alt="AMD" />
-  </p>
-</details>
 
 ---
 
@@ -211,7 +215,6 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
   <a href="https://reddit.com/user/dilip_patel1985"><img src="https://img.shields.io/badge/-Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white&labelColor=FF4500" alt="Reddit" /></a>
   <a href="https://twitch.tv/dilip_patel1985"><img src="https://img.shields.io/badge/-Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white&labelColor=9146FF" alt="Twitch" /></a>
   <a href="https://youtube.com/@kiaan_patel_official"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=FF0000" alt="YouTube" /></a>
-  <a href="mailto:dilip_patel1985@live.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Email" /></a>
 </p>
 
 ---
