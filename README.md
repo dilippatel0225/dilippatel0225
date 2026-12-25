@@ -39,40 +39,10 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ Cloud & Infrastructure</h3>
-      <ul>
-        <li><b>Multi-Cloud Administration:</b> AWS, Azure, GCP & Oracle Cloud</li>
-        <li><b>Infrastructure as Code:</b> Terraform & automated provisioning</li>
-        <li><b>Containers & Orchestration:</b> Kubernetes, Docker & Rancher</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔄 CI/CD, GitOps & Automation</h3>
-      <ul>
-        <li><b>Pipeline Engineering:</b> GitHub Actions, GitLab CI, Jenkins, TeamCity & Travis CI</li>
-        <li><b>Build & Release Automation:</b> FinalBuilder, Continua CI, Maven & Ant</li>
-        <li><b>GitOps Workflows:</b> Repeatable, auditable, zero-downtime delivery</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔒 DevSecOps & Reliability</h3>
-      <ul>
-        <li><b>Security & Compliance:</b> PumaScan, GitLab Security Scanners & SonarQube</li>
-        <li><b>Observability & SRE:</b> Prometheus, Grafana & Elasticsearch</li>
-        <li><b>Process Optimization:</b> DevOps transformation & incident resilience</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Platform & AI-Assisted Ops</h3>
-      <ul>
-        <li><b>Platform Engineering:</b> Self-service developer enablement & standards</li>
-        <li><b>AI-Powered Workflows:</b> Claude, GitHub Copilot & VS Code automation</li>
-        <li><b>Scripting & Tooling:</b> PowerShell, Bash, C#/.NET & Node.js</li>
-      </ul>
-    </td>
+    <td width="25%" valign="top"><b>☁️ Cloud &amp; IaC</b><br/><sub>AWS · Azure · K8s · Terraform</sub></td>
+    <td width="25%" valign="top"><b>🔄 CI/CD &amp; GitOps</b><br/><sub>Actions · GitLab · Jenkins</sub></td>
+    <td width="25%" valign="top"><b>🔒 DevSecOps &amp; SRE</b><br/><sub>SAST · Monitoring · Resilience</sub></td>
+    <td width="25%" valign="top"><b>🖥️ SysAdmin &amp; AI Ops</b><br/><sub>Linux · Windows · Claude/Copilot</sub></td>
   </tr>
 </table>
 
@@ -129,7 +99,6 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
       <img src="https://img.shields.io/badge/SonarQube-black.svg?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD" alt="SonarQube" />
       <img src="https://img.shields.io/badge/PumaScan-0F766E.svg?style=for-the-badge&logoColor=white" alt="PumaScan" />
       <img src="https://img.shields.io/badge/GitLab%20Security%20Scanners-FC6D26.svg?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Security Scanners" />
-      <img src="https://img.shields.io/badge/WireGuard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard" />
     </td>
   </tr>
   <tr>
@@ -138,6 +107,19 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
       <img src="https://img.shields.io/badge/Prometheus-E6522C.svg?style=for-the-badge&logo=Prometheus&logoColor=white" alt="Prometheus" />
       <img src="https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
       <img src="https://img.shields.io/badge/Elasticsearch-005571.svg?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🖥️ System Administration</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/Windows%20Server-0078D4.svg?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+      <img src="https://img.shields.io/badge/Active%20Directory-0078D4.svg?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
+      <img src="https://img.shields.io/badge/VMware-607078.svg?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
+      <img src="https://img.shields.io/badge/NGINX-009639.svg?style=for-the-badge&logo=nginx&logoColor=white" alt="NGINX" />
+      <img src="https://img.shields.io/badge/Apache-D22128.svg?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+      <img src="https://img.shields.io/badge/IIS-0078D4.svg?style=for-the-badge&logo=microsoft&logoColor=white" alt="IIS" />
+      <img src="https://img.shields.io/badge/WireGuard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard" />
     </td>
   </tr>
   <tr>
