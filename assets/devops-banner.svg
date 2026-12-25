@@ -77,10 +77,10 @@
     <text x="0" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5" fill="url(#titleGrad)">Dilip Patel</text>
 
     <!-- Role Subtitle -->
-    <text x="2" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="20" font-weight="600" fill="#94a3b8">
+    <text x="2" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="19" font-weight="600" fill="#94a3b8">
       Sr. DevOps &amp; Cloud Engineer
       <tspan fill="#475569">  |  </tspan>
-      <tspan fill="#a78bfa">Platform &amp; DevSecOps</tspan>
+      <tspan fill="#a78bfa">Sr. System Administrator</tspan>
     </text>
 
     <!-- Focus Line -->

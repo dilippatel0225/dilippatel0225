@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./assets/devops-banner.svg" alt="Dilip Patel — Sr. DevOps & Cloud Engineer" width="100%" />
+  <img src="./assets/devops-banner.svg" alt="Dilip Patel — Sr. DevOps & Cloud Engineer | Sr. System Administrator" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+Resilient+Cloud-Native+Platforms+%26+GitOps+Pipelines;Automating+Multi-Cloud+Infrastructure+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);Embedding+DevSecOps%2C+SRE+%26+Observability+by+Design;Accelerating+Engineering+with+AI-Assisted+Ops+(Claude+%E2%80%A2+Copilot)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Sr.+DevOps+%26+Cloud+Engineer+%7C+Sr.+System+Administrator;Building+Resilient+Cloud-Native+Platforms+%26+GitOps+Pipelines;Automating+Multi-Cloud+Infrastructure+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);Embedding+DevSecOps%2C+SRE+%26+Observability+by+Design;Accelerating+Engineering+with+AI-Assisted+Ops+(Claude+%E2%80%A2+Copilot)" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Sr.%20DevOps%20%26%20Cloud%20Engineer-38bdf8?style=for-the-badge" alt="Role" />
-  <img src="https://img.shields.io/badge/Focus-Platform%20Engineering%20%26%20GitOps-a78bfa?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Security-DevSecOps%20%26%20Zero--Trust-34d399?style=for-the-badge" alt="Security" />
+  <img src="https://img.shields.io/badge/Sr.%20DevOps%20%26%20Cloud%20Engineer-38bdf8?style=for-the-badge" alt="Sr. DevOps & Cloud Engineer" />
+  <img src="https://img.shields.io/badge/Sr.%20System%20Administrator-a78bfa?style=for-the-badge" alt="Sr. System Administrator" />
+  <img src="https://img.shields.io/badge/DevSecOps%20%26%20GitOps-34d399?style=for-the-badge" alt="DevSecOps & GitOps" />
   <a href="https://visitcount.itsvg.in">
     <img src="https://komarev.com/ghpvc/?username=dilippatel0225&label=Profile%20Views&color=6272A4&style=for-the-badge" alt="Profile views" />
   </a>
@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I'm a **Senior DevOps & Cloud Engineer** specializing in **Cloud-Native Architecture**, **GitOps Workflows**, **Platform Engineering**, and **DevSecOps**. I help engineering teams ship faster and safer by building automated, observable, and scalable infrastructure across **AWS**, **Azure**, and hybrid environments.
+I'm a **Sr. DevOps & Cloud Engineer** and **Sr. System Administrator** specializing in **Cloud-Native Architecture**, **GitOps Workflows**, **Platform Engineering**, and **DevSecOps**. I help engineering teams ship faster and safer by building automated, observable, and scalable infrastructure across **AWS**, **Azure**, and hybrid environments.
 
 I also actively integrate **AI-powered developer workflows** — leveraging **Claude**, **GitHub Copilot**, and modern AI assistants in **VS Code** — to automate repetitive operational toil, strengthen code quality, and accelerate delivery velocity across the SDLC.
 
@@ -213,8 +213,8 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilippatel0225&show_icons=true&theme=dracula&hide=issues,prs&hide_border=true&bg_color=0d1117" alt="Dilip's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=dilippatel0225&layout=compact&theme=dracula&hide=html,css&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dilippatel0225&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=1800&theme=dracula&hide_border=true&bg_color=0d1117" alt="Dilip's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=dilippatel0225&layout=compact&cache_seconds=1800&theme=dracula&hide=html,css&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
 </p>
 
 <p align="center">
