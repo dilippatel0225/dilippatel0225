@@ -213,16 +213,21 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilippatel0225&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=1800&theme=dracula&hide_border=true&bg_color=0d1117" alt="Dilip's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=dilippatel0225&layout=compact&cache_seconds=1800&theme=dracula&hide=html,css&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub profile details" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub stats" height="190" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dilippatel0225&theme=dracula" alt="Top commit languages" height="190" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dilippatel0225&theme=dracula" alt="Repos per language" height="190" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dilippatel0225&theme=dracula" alt="Productive time" height="190" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilippatel0225&theme=dracula&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dilippatel0225&theme=dracula&no-frame=false&no-bg=true&margin-w=6&row=1" alt="GitHub trophies" />
 </p>
 
 ---
