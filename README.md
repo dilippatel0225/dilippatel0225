@@ -186,6 +186,10 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 ## 📊 GitHub Analytics
 
 <p align="center">
+  <img src="./assets/profile-details.svg" alt="Dilip's GitHub profile details" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub stats" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dilippatel0225&theme=dracula" alt="Top commit languages" width="49%" />
 </p>

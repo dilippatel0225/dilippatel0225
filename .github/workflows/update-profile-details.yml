@@ -1,0 +1,40 @@
+name: Update Profile Details Card
+
+on:
+  schedule:
+    # Refresh daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-card:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and sanitize profile-details card
+        run: |
+          mkdir -p assets
+          curl -fsSL "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilippatel0225&theme=dracula" -o /tmp/profile-details.svg
+          python3 - <<'PY'
+          import re, pathlib
+          svg = pathlib.Path("/tmp/profile-details.svg").read_text(encoding="utf-8")
+          # Remove envelope icon (item index 3) and email text row
+          svg = re.sub(r'<g class="gpsc-item" style="--gpsc-i: 3;">.*?</g></g>', '', svg)
+          svg = re.sub(r'<text x="21" y="98"[^>]*>[^<]*</text>', '', svg)
+          pathlib.Path("assets/profile-details.svg").write_text(svg, encoding="utf-8")
+          PY
+
+      - name: Commit updated SVG if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-details.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile-details card (without email)"
+            git push
+          fi
