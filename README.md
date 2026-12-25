@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Sr.+DevOps+%26+Cloud+Engineer+%7C+Sr.+System+Administrator;Building+Resilient+Cloud-Native+Platforms+%26+GitOps+Pipelines;Automating+Multi-Cloud+Infrastructure+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);Embedding+DevSecOps%2C+SRE+%26+Observability+by+Design;Accelerating+Engineering+with+AI-Assisted+Ops+(Claude+%E2%80%A2+Copilot)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Sr.+DevOps+%26+Cloud+Engineer+%7C+Sr.+System+Administrator;Building+Resilient+Cloud-Native+Platforms+%26+GitOps+Pipelines;Automating+Multi-Cloud+Infrastructure+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);Embedding+DevSecOps%2C+SRE+%26+Observability+by+Design;Accelerating+Engineering+with+AI-Assisted+Ops+(Claude+%E2%80%A2+Copilot)" alt="Typing SVG" />
 </p>
 
 <p align="center">
