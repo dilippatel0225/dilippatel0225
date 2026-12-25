@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/devops-banner.svg" alt="Dilip Patel — Sr. DevOps & Cloud Engineer | Sr. System Administrator" width="100%" />
+  <img src="./assets/devops-banner.svg" alt="Dilip Patel — Sr. DevOps & Cloud Engineer | Sr. System Administrator — From Floppies to the Cloud" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/microsoft-journey.jpg" alt="My Microsoft Journey — From Floppies to the Cloud — 25+ Years of Technology Evolution" width="100%" />
 </p>
 
 <p align="center">

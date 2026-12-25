@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Dilip Patel — Sr. DevOps and Cloud Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Dilip Patel — Sr. DevOps and Cloud Engineer | Sr. System Administrator — From Floppies to the Cloud">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
@@ -36,82 +36,91 @@
   </defs>
 
   <!-- Base Canvas -->
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glowLeft)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glowRight)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowLeft)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
 
   <!-- Top Accent Bar -->
   <rect x="120" y="0" width="960" height="3" fill="url(#accentLine)"/>
 
-  <!-- Subtle Right-Side Terminal Card -->
-  <g transform="translate(830, 52)">
-    <rect width="318" height="196" rx="10" fill="#0b101b" fill-opacity="0.88" stroke="#334155" stroke-width="1"/>
-    <!-- Window Chrome -->
+  <!-- Right-Side Terminal Card -->
+  <g transform="translate(816, 48)">
+    <rect width="340" height="224" rx="10" fill="#0b101b" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
     <circle cx="18" cy="18" r="4.5" fill="#f87171"/>
     <circle cx="34" cy="18" r="4.5" fill="#fbbf24"/>
     <circle cx="50" cy="18" r="4.5" fill="#34d399"/>
-    <text x="159" y="22" text-anchor="middle" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b">devops-platform ~ prod</text>
-    <line x1="0" y1="34" x2="318" y2="34" stroke="#1e293b" stroke-width="1"/>
-    <!-- Terminal Lines -->
-    <text x="16" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">$</text>
-    <text x="30" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">kubectl get cluster --env=prod</text>
-    <text x="16" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#34d399">● STATUS   Healthy · HA Multi-AZ</text>
-    <text x="16" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">$</text>
-    <text x="30" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">terraform plan -out=infra.tfplan</text>
-    <text x="16" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#a78bfa">✓ IAC      Drift-Free · Automated</text>
-    <text x="16" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">$</text>
-    <text x="30" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">gitops sync --security=strict</text>
-    <text x="16" y="175" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#34d399">✓ PIPELINE Zero-Trust · Observed</text>
+    <text x="170" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#64748b">devops-platform ~ prod</text>
+    <line x1="0" y1="35" x2="340" y2="35" stroke="#1e293b" stroke-width="1"/>
+
+    <text x="16" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">$</text>
+    <text x="30" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">journey --since="Early '90s"</text>
+    <text x="16" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#fbbf24">★ Win 3.1 → Hotmail → M365</text>
+
+    <text x="16" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">$</text>
+    <text x="30" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">kubectl get cluster --env=prod</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#34d399">● STATUS   Healthy · HA Multi-AZ</text>
+
+    <text x="16" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">$</text>
+    <text x="30" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">gitops sync --security=strict</text>
+    <text x="16" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#a78bfa">✓ PIPELINE Zero-Trust · AI Ops</text>
+
+    <text x="16" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">25+ years • still evolving</text>
   </g>
 
   <!-- Left Content: Identity -->
-  <g transform="translate(56, 56)">
-    <!-- Status Badge -->
-    <rect x="0" y="0" width="214" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1"/>
-    <circle cx="15" cy="13" r="4" fill="#34d399"/>
-    <text x="27" y="17" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.6" fill="#cbd5e1">CLOUD-NATIVE &amp; AI-OPS</text>
+  <g transform="translate(52, 46)">
+    <!-- Status Badge with 25+ Years Hook -->
+    <rect x="0" y="0" width="332" height="30" rx="15" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="1"/>
+    <circle cx="16" cy="15" r="4.5" fill="#fbbf24"/>
+    <text x="29" y="20" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#fef3c7">25+ YEARS OF TECHNOLOGY EVOLUTION</text>
 
     <!-- Main Name -->
-    <text x="0" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="53" font-weight="800" letter-spacing="-0.5" fill="url(#titleGrad)">Dilip Patel</text>
+    <text x="0" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.5" fill="url(#titleGrad)">Dilip Patel</text>
 
     <!-- Role Subtitle -->
-    <text x="2" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="20" font-weight="600" fill="#94a3b8">
+    <text x="2" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21" font-weight="600" fill="#94a3b8">
       Sr. DevOps &amp; Cloud Engineer
       <tspan fill="#475569">  |  </tspan>
       <tspan fill="#a78bfa">Sr. System Administrator</tspan>
     </text>
 
+    <!-- Signature Journey Tagline -->
+    <text x="2" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16" font-weight="600" font-style="italic" fill="#38bdf8">
+      From Floppies to the Cloud
+      <tspan font-style="normal" fill="#64748b">  •  Windows 3.1  →  Cloud-Native  →  AI-Assisted Ops</tspan>
+    </text>
+
     <!-- Focus Line -->
-    <text x="2" y="144" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="14.5" fill="#64748b">
-      AWS  •  Azure  •  Kubernetes  •  GitOps  •  Terraform  •  SRE  •  CI/CD  •  AI-Assisted Engineering
+    <text x="2" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="14" fill="#64748b">
+      AWS  •  Azure  •  Kubernetes  •  GitOps  •  Terraform  •  DevSecOps  •  SRE  •  CI/CD
     </text>
 
     <!-- Mini Pipeline Flow Bar -->
-    <g transform="translate(0, 174)">
-      <line x1="20" y1="14" x2="620" y2="14" stroke="url(#pipeGrad)" stroke-width="2" stroke-opacity="0.65"/>
+    <g transform="translate(0, 200)">
+      <line x1="20" y1="15" x2="640" y2="15" stroke="url(#pipeGrad)" stroke-width="2" stroke-opacity="0.65"/>
 
-      <rect x="0" y="2" width="76" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
-      <text x="38" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#38bdf8">PLAN</text>
+      <rect x="0" y="1" width="80" height="28" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+      <text x="40" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38bdf8">PLAN</text>
 
-      <rect x="108" y="2" width="76" height="24" rx="6" fill="#0f172a" stroke="#60a5fa" stroke-width="1"/>
-      <text x="146" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#60a5fa">CODE</text>
+      <rect x="110" y="1" width="80" height="28" rx="6" fill="#0f172a" stroke="#60a5fa" stroke-width="1"/>
+      <text x="150" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#60a5fa">CODE</text>
 
-      <rect x="216" y="2" width="76" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="1"/>
-      <text x="254" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#818cf8">BUILD</text>
+      <rect x="220" y="1" width="80" height="28" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="1"/>
+      <text x="260" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#818cf8">BUILD</text>
 
-      <rect x="324" y="2" width="76" height="24" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1"/>
-      <text x="362" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#a78bfa">SCAN</text>
+      <rect x="330" y="1" width="80" height="28" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1"/>
+      <text x="370" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#a78bfa">SCAN</text>
 
-      <rect x="432" y="2" width="82" height="24" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1"/>
-      <text x="473" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">DEPLOY</text>
+      <rect x="440" y="1" width="88" height="28" rx="6" fill="#0f172a" stroke="#2dd4bf" stroke-width="1"/>
+      <text x="484" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#2dd4bf">DEPLOY</text>
 
-      <rect x="546" y="2" width="86" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="1"/>
-      <text x="589" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#34d399">OBSERVE</text>
+      <rect x="558" y="1" width="96" height="28" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="1"/>
+      <text x="606" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#34d399">OBSERVE</text>
     </g>
   </g>
 
   <!-- Bottom Accent Bar -->
-  <rect x="120" y="297" width="960" height="3" fill="url(#accentLine)" opacity="0.7"/>
+  <rect x="120" y="317" width="960" height="3" fill="url(#accentLine)" opacity="0.7"/>
 </svg>
