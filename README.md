@@ -23,5 +23,7 @@
   ## 💰 You can help me by Donating
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://buymeacoffee.com/dilip_patel1985) 
 
-  
+## 𝗦𝘁𝗮𝘁𝘀
+
+![Dilip's github stats](https://github-readme-stats.vercel.app/api?username=dilippatel0225&show_icons=true&theme=dracula)  
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
