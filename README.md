@@ -37,14 +37,9 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 
 ## ⚡ Core Expertise
 
-<table width="100%">
-  <tr>
-    <td width="25%" valign="top"><b>☁️ Cloud &amp; IaC</b><br/><sub>AWS · Azure · K8s · Terraform</sub></td>
-    <td width="25%" valign="top"><b>🔄 CI/CD &amp; GitOps</b><br/><sub>Actions · GitLab · Jenkins</sub></td>
-    <td width="25%" valign="top"><b>🔒 DevSecOps &amp; SRE</b><br/><sub>SAST · Monitoring · Resilience</sub></td>
-    <td width="25%" valign="top"><b>🖥️ SysAdmin &amp; AI Ops</b><br/><sub>Linux · Windows · Claude/Copilot</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/core-expertise.svg" alt="Core Expertise — Cloud & IaC, CI/CD & GitOps, DevSecOps & SRE, SysAdmin & AI Ops" width="100%" />
+</p>
 
 ---
 
