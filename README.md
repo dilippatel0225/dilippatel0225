@@ -80,42 +80,9 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 
 ## 🏆 Certifications
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft" /><br/><br/>
-      <b>MCTS</b><br/>
-      <sub>Microsoft Certified Technology Specialist</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft" /><br/><br/>
-      <b>MCP</b><br/>
-      <sub>Microsoft Certified Professional</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet" /><br/><br/>
-      <b>NSE 1</b><br/>
-      <sub>Fortinet Security Expert</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet" /><br/><br/>
-      <b>NSE 2</b><br/>
-      <sub>Fortinet Security Expert</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /><br/><br/>
-      <b>GitLab CI/CD Certified</b><br/>
-      <sub>GitLab</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /><br/><br/>
-      <b>GitLab &amp; Git Fundamentals Certified</b><br/>
-      <sub>GitLab</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/certifications.svg" alt="Certifications — MCTS, MCP, Fortinet NSE 1 & NSE 2, GitLab CI/CD Certified, GitLab & Git Fundamentals Certified" width="100%" />
+</p>
 
 ---
 
