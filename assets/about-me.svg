@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="About Dilip Patel — Sr. DevOps and Cloud Engineer, Sr. System Administrator">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#121622"/>
+      <stop offset="100%" stop-color="#1a162c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="30%" r="42%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="1200" height="248" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="248" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="248" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="246.5" rx="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Left Panel: AI-Era YAML Profile Card -->
+  <g transform="translate(22, 20)">
+    <rect width="632" height="208" rx="10" fill="#0b101b" stroke="#334155" stroke-width="1"/>
+    <!-- Editor chrome -->
+    <circle cx="18" cy="17" r="4.5" fill="#f87171"/>
+    <circle cx="34" cy="17" r="4.5" fill="#fbbf24"/>
+    <circle cx="50" cy="17" r="4.5" fill="#34d399"/>
+    <text x="316" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b">dilip-patel.profile.yaml</text>
+    <line x1="0" y1="33" x2="632" y2="33" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Syntax-highlighted YAML -->
+    <text x="20" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <tspan fill="#38bdf8">roles</tspan><tspan fill="#64748b">:</tspan>
+      <tspan fill="#e2e8f0"> [</tspan><tspan fill="#34d399">"Sr. DevOps &amp; Cloud Engineer"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#34d399">"Sr. System Admin"</tspan><tspan fill="#e2e8f0">]</tspan>
+    </text>
+    <text x="20" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <tspan fill="#38bdf8">cloud</tspan><tspan fill="#64748b">:</tspan>
+      <tspan fill="#e2e8f0"> [</tspan><tspan fill="#fbbf24">AWS</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fbbf24">Azure</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fbbf24">GCP</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fbbf24">Oracle</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fbbf24">Hybrid-Infra</tspan><tspan fill="#e2e8f0">]</tspan>
+    </text>
+    <text x="20" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <tspan fill="#38bdf8">pillars</tspan><tspan fill="#64748b">:</tspan>
+      <tspan fill="#e2e8f0"> [</tspan><tspan fill="#a78bfa">Kubernetes</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#a78bfa">GitOps</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#a78bfa">DevSecOps</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#a78bfa">SRE</tspan><tspan fill="#e2e8f0">]</tspan>
+    </text>
+    <text x="20" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <tspan fill="#38bdf8">ai_ops</tspan><tspan fill="#64748b">:</tspan>
+      <tspan fill="#e2e8f0"> [</tspan><tspan fill="#f472b6">Claude</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#f472b6">Antigravity</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#f472b6">Copilot</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#f472b6">Codex</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#f472b6">Gemini</tspan><tspan fill="#e2e8f0">]</tspan>
+    </text>
+    <text x="20" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <tspan fill="#38bdf8">mission</tspan><tspan fill="#64748b">:</tspan>
+      <tspan fill="#34d399"> "Automate toil. Ship securely. Scale with confidence."</tspan>
+    </text>
+    <text x="20" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <tspan fill="#38bdf8">open_to</tspan><tspan fill="#64748b">:</tspan>
+      <tspan fill="#e2e8f0"> [</tspan><tspan fill="#38bdf8">Cloud Architects</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#38bdf8">Platform Teams</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#38bdf8">Tech Leaders</tspan><tspan fill="#e2e8f0">]</tspan>
+    </text>
+  </g>
+
+  <!-- Right Panel: 3 Modern Highlight Cards -->
+  <!-- Pillar 1 -->
+  <g transform="translate(674, 20)">
+    <rect width="504" height="62" rx="10" fill="#0b101b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2.5" fill="#38bdf8"/>
+    <text x="24" y="27" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">⚡ Cloud-Native &amp; Platform Architecture</text>
+    <text x="24" y="48" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Scalable multi-cloud infrastructure, GitOps &amp; high-availability systems.</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(674, 93)">
+    <rect width="504" height="62" rx="10" fill="#0b101b" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2.5" fill="#34d399"/>
+    <text x="24" y="27" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">🛡️ Zero-Trust DevSecOps &amp; Reliability</text>
+    <text x="24" y="48" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Automated security scanning, observability &amp; resilient SRE operations.</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(674, 166)">
+    <rect width="504" height="62" rx="10" fill="#0b101b" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="62" rx="2.5" fill="#a78bfa"/>
+    <text x="24" y="27" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">🤖 AI-Native Engineering Workflows</text>
+    <text x="24" y="48" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Turning LLMs &amp; copilots into daily force multipliers across the SDLC.</text>
+  </g>
+</svg>

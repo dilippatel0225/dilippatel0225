@@ -19,11 +19,9 @@
 
 ## 👋 About Me
 
-I'm a **Sr. DevOps & Cloud Engineer** and **Sr. System Administrator** specializing in **Cloud-Native Architecture**, **GitOps Workflows**, **Platform Engineering**, and **DevSecOps**. I help engineering teams ship faster and safer by building automated, observable, and scalable infrastructure across **AWS**, **Azure**, and hybrid environments.
-
-I also actively integrate **AI-powered developer workflows** — leveraging **Claude**, **GitHub Copilot**, and modern AI assistants in **VS Code** — to automate repetitive operational toil, strengthen code quality, and accelerate delivery velocity across the SDLC.
-
-> **Open to connecting** with fellow DevOps Engineers, Cloud Architects, Platform Engineers, and Technology Leaders to share ideas, collaborate on automation, and build the next generation of reliable, AI-powered infrastructure.
+<p align="center">
+  <img src="./assets/about-me.svg" alt="About Dilip Patel — Sr. DevOps & Cloud Engineer | Sr. System Administrator" width="100%" />
+</p>
 
 ---
 
