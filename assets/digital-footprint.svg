@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Digital Footprint — End-to-End DevOps Delivery">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Digital Footprint — End-to-End DevOps Delivery">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
@@ -23,87 +23,87 @@
   </defs>
 
   <!-- Container -->
-  <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
-  <rect width="1200" height="220" rx="14" fill="url(#grid)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect width="1200" height="246" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="246" rx="14" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="244.5" rx="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
 
   <!-- Top Header Strip -->
-  <text x="34" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#64748b">DIGITAL FOOTPRINT</text>
-  <text x="1166" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#475569">end-to-end automated lifecycle  •  continuous feedback</text>
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#94a3b8">DIGITAL FOOTPRINT</text>
+  <text x="1172" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#64748b">end-to-end automated lifecycle  •  continuous feedback</text>
 
   <!-- Main Connecting Pipeline Line -->
-  <line x1="115" y1="108" x2="1085" y2="108" stroke="url(#flowLine)" stroke-width="2.5" stroke-opacity="0.75"/>
+  <line x1="115" y1="116" x2="1085" y2="116" stroke="url(#flowLine)" stroke-width="2.5" stroke-opacity="0.75"/>
 
   <!-- Arrows between nodes -->
-  <polygon points="212,108 202,102 202,114" fill="#38bdf8"/>
-  <polygon points="402,108 392,102 392,114" fill="#60a5fa"/>
-  <polygon points="592,108 582,102 582,114" fill="#818cf8"/>
-  <polygon points="782,108 772,102 772,114" fill="#a78bfa"/>
-  <polygon points="972,108 962,102 962,114" fill="#2dd4bf"/>
+  <polygon points="210,116 200,110 200,122" fill="#38bdf8"/>
+  <polygon points="402,116 392,110 392,122" fill="#60a5fa"/>
+  <polygon points="594,116 584,110 584,122" fill="#818cf8"/>
+  <polygon points="786,116 776,110 776,122" fill="#a78bfa"/>
+  <polygon points="978,116 968,110 968,122" fill="#2dd4bf"/>
 
   <!-- Card 1: PLAN -->
-  <g transform="translate(34, 58)">
-    <rect width="160" height="100" rx="10" fill="#0b101b" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="0" width="160" height="4" rx="2" fill="#38bdf8"/>
-    <text x="80" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#38bdf8">01 · PLAN</text>
-    <text x="80" y="53" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">Architecture</text>
-    <text x="80" y="74" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">Jira • Specs</text>
-    <text x="80" y="89" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#64748b">Design &amp; SLOs</text>
+  <g transform="translate(28, 56)">
+    <rect width="166" height="120" rx="10" fill="#0b101b" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="166" height="4" rx="2" fill="#38bdf8"/>
+    <text x="83" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#38bdf8">01 · PLAN</text>
+    <text x="83" y="59" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Architecture</text>
+    <text x="83" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Jira • Specs</text>
+    <text x="83" y="105" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#64748b">Design &amp; SLOs</text>
   </g>
 
   <!-- Card 2: CODE -->
-  <g transform="translate(224, 58)">
-    <rect width="160" height="100" rx="10" fill="#0b101b" stroke="#60a5fa" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="0" width="160" height="4" rx="2" fill="#60a5fa"/>
-    <text x="80" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#60a5fa">02 · CODE</text>
-    <text x="80" y="53" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">Git &amp; AI Ops</text>
-    <text x="80" y="74" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">Git • VS Code</text>
-    <text x="80" y="89" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#64748b">Claude • Copilot</text>
+  <g transform="translate(220, 56)">
+    <rect width="166" height="120" rx="10" fill="#0b101b" stroke="#60a5fa" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="166" height="4" rx="2" fill="#60a5fa"/>
+    <text x="83" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#60a5fa">02 · CODE</text>
+    <text x="83" y="59" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Git &amp; AI Ops</text>
+    <text x="83" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Git • VS Code</text>
+    <text x="83" y="105" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#64748b">Claude • Copilot</text>
   </g>
 
   <!-- Card 3: BUILD -->
-  <g transform="translate(414, 58)">
-    <rect width="160" height="100" rx="10" fill="#0b101b" stroke="#818cf8" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="0" width="160" height="4" rx="2" fill="#818cf8"/>
-    <text x="80" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#818cf8">03 · BUILD</text>
-    <text x="80" y="53" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">CI Pipelines</text>
-    <text x="80" y="74" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">Actions • GitLab</text>
-    <text x="80" y="89" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#64748b">Jenkins • TeamCity</text>
+  <g transform="translate(412, 56)">
+    <rect width="166" height="120" rx="10" fill="#0b101b" stroke="#818cf8" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="166" height="4" rx="2" fill="#818cf8"/>
+    <text x="83" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#818cf8">03 · BUILD</text>
+    <text x="83" y="59" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">CI Pipelines</text>
+    <text x="83" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Actions • GitLab</text>
+    <text x="83" y="105" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#64748b">Jenkins • TeamCity</text>
   </g>
 
   <!-- Card 4: SCAN -->
-  <g transform="translate(604, 58)">
-    <rect width="160" height="100" rx="10" fill="#0b101b" stroke="#a78bfa" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="0" width="160" height="4" rx="2" fill="#a78bfa"/>
-    <text x="80" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#a78bfa">04 · SCAN</text>
-    <text x="80" y="53" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">DevSecOps</text>
-    <text x="80" y="74" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">PumaScan • Sonar</text>
-    <text x="80" y="89" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#64748b">SAST • Compliance</text>
+  <g transform="translate(604, 56)">
+    <rect width="166" height="120" rx="10" fill="#0b101b" stroke="#a78bfa" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="166" height="4" rx="2" fill="#a78bfa"/>
+    <text x="83" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#a78bfa">04 · SCAN</text>
+    <text x="83" y="59" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">DevSecOps</text>
+    <text x="83" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">PumaScan • Sonar</text>
+    <text x="83" y="105" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#64748b">SAST • Compliance</text>
   </g>
 
   <!-- Card 5: DEPLOY -->
-  <g transform="translate(794, 58)">
-    <rect width="160" height="100" rx="10" fill="#0b101b" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="0" width="160" height="4" rx="2" fill="#2dd4bf"/>
-    <text x="80" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">05 · DEPLOY</text>
-    <text x="80" y="53" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">GitOps &amp; IaC</text>
-    <text x="80" y="74" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">K8s • Docker</text>
-    <text x="80" y="89" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#64748b">Terraform • Cloud</text>
+  <g transform="translate(796, 56)">
+    <rect width="166" height="120" rx="10" fill="#0b101b" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="166" height="4" rx="2" fill="#2dd4bf"/>
+    <text x="83" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#2dd4bf">05 · DEPLOY</text>
+    <text x="83" y="59" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">GitOps &amp; IaC</text>
+    <text x="83" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">K8s • Docker</text>
+    <text x="83" y="105" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#64748b">Terraform • Cloud</text>
   </g>
 
   <!-- Card 6: OBSERVE -->
-  <g transform="translate(984, 58)">
-    <rect width="182" height="100" rx="10" fill="#0b101b" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="0" width="182" height="4" rx="2" fill="#34d399"/>
-    <text x="91" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#34d399">06 · OBSERVE</text>
-    <text x="91" y="53" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">SRE &amp; Telemetry</text>
-    <text x="91" y="74" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">Prometheus • Grafana</text>
-    <text x="91" y="89" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#64748b">Logs • Alerts • Scale</text>
+  <g transform="translate(988, 56)">
+    <rect width="184" height="120" rx="10" fill="#0b101b" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="0" width="184" height="4" rx="2" fill="#34d399"/>
+    <text x="92" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" fill="#34d399">06 · OBSERVE</text>
+    <text x="92" y="59" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">SRE &amp; Metrics</text>
+    <text x="92" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#94a3b8">Prometheus • Grafana</text>
+    <text x="92" y="105" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#64748b">Logs • Alerts • Scale</text>
   </g>
 
   <!-- Continuous Feedback Loop Path -->
-  <path d="M 1075 158 L 1075 186 Q 1075 194 1067 194 L 122 194 Q 114 194 114 186 L 114 166" fill="none" stroke="url(#returnLine)" stroke-width="1.5" stroke-dasharray="6,5"/>
-  <polygon points="114,159 109,169 119,169" fill="#38bdf8" opacity="0.8"/>
-  <rect x="476" y="183" width="248" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-  <text x="600" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#94a3b8">↺ CONTINUOUS FEEDBACK LOOP</text>
+  <path d="M 1080 176 L 1080 208 Q 1080 216 1072 216 L 119 216 Q 111 216 111 208 L 111 185" fill="none" stroke="url(#returnLine)" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <polygon points="111,177 106,187 116,187" fill="#38bdf8" opacity="0.8"/>
+  <rect x="448" y="203" width="304" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="600" y="221" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="0.5" fill="#94a3b8">↺ CONTINUOUS FEEDBACK LOOP</text>
 </svg>
