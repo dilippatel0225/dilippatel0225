@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/microsoft-journey.jpg" alt="My Microsoft Journey — From Floppies to the Cloud — 25+ Years of Technology Evolution" width="100%" />
+  <img src="./assets/microsoft-journey-card.svg" alt="My Microsoft Journey — From Floppies to the Cloud — 25+ Years of Technology Evolution" width="100%" />
 </p>
 
 <p align="center">
