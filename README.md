@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Sr.+DevOps+%26+Cloud+Engineer+%7C+Sr.+System+Administrator;Building+Resilient+Cloud-Native+Platforms+%26+GitOps+Pipelines;Automating+Multi-Cloud+Infrastructure+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);Embedding+DevSecOps%2C+SRE+%26+Observability+by+Design;Accelerating+Engineering+with+AI-Assisted+Ops+(Claude+%E2%80%A2+Copilot)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Sr.+DevOps+%26+Cloud+Engineer+%7C+Sr.+System+Administrator;Building+Resilient+Cloud-Native+Platforms+%26+GitOps+Pipelines;Automating+Multi-Cloud+Infrastructure+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);Embedding+DevSecOps%2C+SRE+%26+Observability+by+Design;Accelerating+Engineering+with+AI-Assisted+Ops+(Claude+%E2%80%A2+Copilot)" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -27,21 +27,17 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 
 ---
 
-## 🔄 DevOps Delivery Blueprint
+## 👣 Digital Footprint
 
-```text
-  ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐
-  │  1.PLAN  │───▶│  2.CODE  │───▶│ 3.BUILD  │───▶│  4.SCAN  │───▶│ 5.DEPLOY │───▶│6.OBSERVE │
-  └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘
-   Jira · Specs    Git · AI Ops    CI Pipelines    SAST · DAST     K8s · GitOps    Metrics · Logs
-                   Claude/Copilot  Actions/GitLab  PumaScan/Sonar  Terraform/IaC   Prom · Grafana
-```
+<p align="center">
+  <img src="./assets/digital-footprint.svg" alt="Digital Footprint — End-to-End DevOps Lifecycle" width="100%" />
+</p>
 
 ---
 
 ## ⚡ Core Expertise
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>☁️ Cloud & Infrastructure</h3>
@@ -125,10 +121,10 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 
 ## 🛠️ Tech Stack
 
-<table>
+<table width="100%">
   <tr>
-    <td width="24%"><b>☁️ Cloud Platforms</b></td>
-    <td>
+    <td width="22%"><b>☁️ Cloud Platforms</b></td>
+    <td width="78%">
       <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
       <img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
       <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" />
@@ -213,21 +209,21 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub profile details" width="95%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub profile details" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub stats" height="190" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dilippatel0225&theme=dracula" alt="Top commit languages" height="190" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub stats" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dilippatel0225&theme=dracula" alt="Top commit languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dilippatel0225&theme=dracula" alt="Repos per language" height="190" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dilippatel0225&theme=dracula" alt="Productive time" height="190" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dilippatel0225&theme=dracula" alt="Repos per language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dilippatel0225&theme=dracula" alt="Productive time" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilippatel0225&theme=dracula&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilippatel0225&theme=dracula&hide_border=true&background=0d1117" alt="GitHub Streak" width="70%" />
 </p>
 
 ---
