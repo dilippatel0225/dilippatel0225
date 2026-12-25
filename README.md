@@ -186,10 +186,6 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub profile details" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilippatel0225&theme=dracula" alt="Dilip's GitHub stats" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dilippatel0225&theme=dracula" alt="Top commit languages" width="49%" />
 </p>
@@ -215,6 +211,7 @@ I also actively integrate **AI-powered developer workflows** — leveraging **Cl
   <a href="https://reddit.com/user/dilip_patel1985"><img src="https://img.shields.io/badge/-Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white&labelColor=FF4500" alt="Reddit" /></a>
   <a href="https://twitch.tv/dilip_patel1985"><img src="https://img.shields.io/badge/-Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white&labelColor=9146FF" alt="Twitch" /></a>
   <a href="https://youtube.com/@kiaan_patel_official"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=FF0000" alt="YouTube" /></a>
+  <a href="mailto:dilip_patel1985@live.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Email" /></a>
 </p>
 
 ---
